@@ -1,19 +1,19 @@
 {
   "feeds": "auto",
-  "header": true,
+  "header": false,
   "rows": {
     "top": 90,
     "underRail": false,
     "inset": 30,
     "card": "classic",
-    "cardWidth": 400,
+    "cardWidth": 540,
     "cardGap": 30,
     "rowHeight": 500,
-    "gridColumns": 4,
-    "gridCardWidth": 400,
+    "gridColumns": 3,
+    "gridCardWidth": 540,
     "gridGap": 30,
-    "gridRowHeight": 380,
-    "gridTitledRowHeight": 440
+    "gridRowHeight": 440,
+    "gridTitledRowHeight": 500
   },
   "grid": {
     "top": 110,

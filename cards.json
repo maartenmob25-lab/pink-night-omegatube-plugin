@@ -1,17 +1,17 @@
 {
   "classic": {
     "info": "box",
-    "focusScale": 1.05,
+    "focusScale": 1.04,
     "mask": "images/card_mask.png",
     "outline": "images/card_ring.9.png",
-    "boxHeight": 120,
+    "boxHeight": 104,
     "boxColor": "cardInfo",
     "boxFocusedColor": "cardInfoFocused",
     "textFocusedColor": "cardTextFocused"
   },
   "glass": {
     "info": "overlay",
-    "focusScale": 1.05,
+    "focusScale": 1.04,
     "mask": "images/card_mask.png",
     "outline": "images/card_ring.9.png",
     "overlayTextColor": "text",

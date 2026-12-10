@@ -26,11 +26,11 @@
   },
   "type": {
     "title": 34,
-    "body": 24,
-    "small": 20
+    "body": 20,
+    "small": 19
   },
   "radius": {
-    "card": 12,
+    "card": 14,
     "panel": 16
   }
 }

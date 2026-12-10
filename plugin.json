@@ -1,0 +1,8 @@
+{
+  "id": "io.github.local.pink-night",
+  "name": "Pink Night",
+  "version": "1.0.0",
+  "author": "Personal",
+  "description": "YouTube-style TV layout in dark mode with pink highlights and soft off-white text.",
+  "sdk": "1.0"
+}

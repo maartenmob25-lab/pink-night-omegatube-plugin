@@ -1,0 +1,13 @@
+{
+  "mode": "drawer",
+  "width": 96,
+  "openWidth": 320,
+  "shift": 0,
+  "iconSuffix": "_outline",
+  "panelColor": "#120e12",
+  "panelOpenColor": "#241a21",
+  "currentColor": "#3a2234",
+  "focusedColor": "accent",
+  "focusedTextColor": "#1a0d15",
+  "underlineColor": "accent"
+}

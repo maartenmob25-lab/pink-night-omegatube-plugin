@@ -1,0 +1,23 @@
+{
+  "feeds": "auto",
+  "header": true,
+  "rows": {
+    "top": 90,
+    "underRail": false,
+    "inset": 30,
+    "card": "classic",
+    "cardWidth": 400,
+    "cardGap": 30,
+    "rowHeight": 500,
+    "gridColumns": 4,
+    "gridCardWidth": 400,
+    "gridGap": 30,
+    "gridRowHeight": 380,
+    "gridTitledRowHeight": 440
+  },
+  "grid": {
+    "top": 110,
+    "left": -1
+  },
+  "tintBelowFirstRow": false
+}

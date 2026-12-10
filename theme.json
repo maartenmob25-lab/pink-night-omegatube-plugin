@@ -1,0 +1,36 @@
+{
+  "colors": {
+    "background": "#120e12",
+    "pageTint": "#120e12",
+    "surface": "#2a1f27",
+    "surfaceHigh": "#3a2234",
+    "surfaceFocused": "#3a2234",
+    "cardInfo": "#120e12",
+    "cardInfoFocused": "#ff6fb5",
+    "cardTextFocused": "#1a0d15",
+    "accent": "#ff4fa3",
+    "text": "#ece3d8",
+    "textDim": "#b7a1ae",
+    "textMuted": "#7d6a75",
+    "scrim": "#000000b3",
+    "panel": "#1c141a",
+    "panelLine": "#33252e",
+    "success": "#2ba640",
+    "glassButton": "#ff4fa399",
+    "glassPanel": "#1c141ae6",
+    "glassHigh": "#ff4fa340",
+    "icon": "#ece3d8",
+    "iconDim": "#b7a1ae",
+    "iconFocused": "#1a0d15",
+    "textFocusedDim": "#5a2342"
+  },
+  "type": {
+    "title": 34,
+    "body": 24,
+    "small": 20
+  },
+  "radius": {
+    "card": 12,
+    "panel": 16
+  }
+}
